@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-19T08:30:05.373Z",
+  "results": [
+    {
+      "id": "tencent",
+      "label": "tencent",
+      "ok": true,
+      "degraded": false,
+      "message": "up",
+      "capabilities": {
+        "quote": {
+          "ok": true,
+          "durationMs": 1120
+        },
+        "search": {
+          "ok": true,
+          "durationMs": 1275
+        }
+      }
+    },
+    {
+      "id": "sina",
+      "label": "sina",
+      "ok": true,
+      "degraded": false,
+      "message": "up",
+      "capabilities": {
+        "quote": {
+          "ok": true,
+          "durationMs": 2171
+        },
+        "search": {
+          "ok": true,
+          "durationMs": 2670
+        }
+      }
+    },
+    {
+      "id": "eastmoney",
+      "label": "eastmoney",
+      "ok": false,
+      "degraded": false,
+      "message": "down",
+      "capabilities": {
+        "quote": {
+          "ok": false,
+          "durationMs": 7774,
+          "error": "Request failed with status 502"
+        },
+        "search": {
+          "ok": false,
+          "durationMs": 5285,
+          "error": "Eastmoney returned a non-JSON (JSONP-like) response, which usually means this request's network/IP was rate-limited or blocked by the upstream: jQuery35108723733748578402_1693632913001..."
+        }
+      }
+    }
+  ]
+}
